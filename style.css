@@ -1,0 +1,69 @@
+body {
+    font-family: Arial;
+    background: #fff;
+    color: #000;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== PDF VIEWER (your existing part) ===== */
+#pdf-container {
+    width: 80%;
+    margin: auto;
+}
+
+canvas {
+    display: block;
+    margin-bottom: 20px;
+    user-select: none;
+}
+
+/* Disable text selection in viewer */
+.viewer * {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+}
+
+/* ===== INDEX PAGE STYLES ===== */
+
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 28px;
+}
+
+.pdf-list {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0;
+    list-style: none;
+}
+
+.pdf-item {
+    background: #b6a4a4;
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    transition: 0.2s ease;
+    border: 1px solid #2a2a2a;
+}
+
+.pdf-item:hover {
+    transform: translateY(-2px);
+    background: #7b6b6b;
+    border-color: #444;
+}
+
+.pdf-item a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+}
+
+.pdf-item span {
+    opacity: 0.6;
+    font-size: 13px;
+}
